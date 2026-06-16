@@ -51,6 +51,9 @@ import { CodeBlockComponent } from '../code-block/code-block.component';
     }
     .ba__col-label--before { color: var(--color-red); }
     .ba__col-label--after { color: var(--color-green); }
+    .ba__col {
+      min-width: 0;
+    }
   `],
 })
 export class BeforeAfterComponent {
